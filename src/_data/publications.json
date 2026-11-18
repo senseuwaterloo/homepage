@@ -13,7 +13,7 @@
     "venue": "Science of Computer Programming",
     "topic": "ai-llm testing",
     "content": "Zhiyuan Chen, Vanessa Nava-Camal, Ahmad Suleiman, Yiming Tang, Daqing Hou, <strong>Weiyi Shang</strong>. An Empirical Study on the Capability of LLMs in Decomposing Bug Reports. <em>Science of Computer Programming.</em>",
-    "pdf": ""
+    "pdf": "SCP2026_Bug_Report_Decomposition.pdf"
   },
   {
     "year": "2026",
@@ -53,7 +53,7 @@
     "venue": "Neurocomputing",
     "topic": "other",
     "content": "Yuqin Liang, Xiaopeng Li, Chen Gao, Xuan Zhang, <strong>Weiyi Shang</strong>, Kunpeng Du, Zhihong Zheng, Hexing Yang and Tong Li. Document-level Event Argument Extraction by Leveraging Span Boundaries and Argument Dependencies. <em>Neurocomputing.</em>",
-    "pdf": ""
+    "pdf": "Neurocomputing2026_LSBAD.pdf"
   },
   {
     "year": "2026",
@@ -85,7 +85,7 @@
     "venue": "Expert Systems with Applications",
     "topic": "other",
     "content": "Yubin Ma, Zhihong Zheng, Xuan Zhang, Zhi Jin, <strong>Weiyi Shang</strong>, Wei Cai, Chen Gao and LinYu Li. Using External Knowledge to Enhance User Preferences for Better Sequential Recommendation. <em>Expert Systems with Applications.</em>",
-    "pdf": ""
+    "pdf": "ESWA2026_KAIR.pdf"
   },
   {
     "year": "2026",
@@ -93,7 +93,7 @@
     "venue": "Expert Systems with Applications",
     "topic": "other",
     "content": "Jiangbin Chen, Xuan Zhang, Kunpeng Du, Shaoheng Xie, Rui Zhu, Junda Li, <strong>Weiyi Shang</strong>, Zhi Jin. Collaborative Denoising and Semantic Preservation: A Sequential Recommendation Model via Frequency-Aware Diffusion and KAN. <em>Expert Systems with Applications.</em>",
-    "pdf": ""
+    "pdf": "ESWA2026_FADKAN.pdf"
   },
   {
     "year": "2026",
@@ -149,7 +149,7 @@
     "venue": "ISSTA",
     "topic": "testing",
     "content": "Youshuai Tan, Zhanwei Zhang, Haonan Zhang, Lianyu Zheng, Zishuo Ding, Jinfu Chen, <strong>Weiyi Shang</strong>. Mathematically-Guided Detection of Floating-Point Errors. <em>ISSTA 2026.</em>",
-    "pdf": ""
+    "pdf": "ISSTA2026_MGDE.pdf"
   },
   {
     "year": "2026",
@@ -205,7 +205,7 @@
     "venue": "ICSE",
     "topic": "ai-llm performance",
     "content": "Zongxiong Chen, Derui Zhu, Kundi Yao, <strong>Weiyi Shang</strong>, Jinfu Chen, Jiahui Geng, Alexander Pretschner, Jens Grossklags, Manfred Hauswirth, Sonja Schimmler. LLM4JMH: Studying the Use of LLMs for Generating Java Performance Microbenchmarks. <em>ICSE 2026.</em>",
-    "pdf": ""
+    "pdf": "ICSE2026_LLM4JMH.pdf"
   },
   {
     "year": "2025",
