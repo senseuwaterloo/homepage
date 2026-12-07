@@ -74,30 +74,6 @@
         "initials": "ML"
       },
       {
-        "name": "Tengyi Xu",
-        "role": "Undergraduate Student",
-        "affiliation": "University of Waterloo",
-        "initials": "TX"
-      },
-      {
-        "name": "Tianqin Meng",
-        "role": "Undergraduate Student",
-        "affiliation": "University of Waterloo",
-        "photo": "tianqin-meng.jpg"
-      },
-      {
-        "name": "Lily Wang",
-        "role": "Undergraduate Student",
-        "affiliation": "University of Waterloo",
-        "initials": "LW"
-      },
-      {
-        "name": "Chloe Wei",
-        "role": "Undergraduate Student",
-        "affiliation": "University of Waterloo",
-        "photo": "chloe-wei.jpg"
-      },
-      {
         "name": "Pramod Chavali",
         "role": "Undergraduate Student",
         "affiliation": "University of Toronto",
@@ -302,6 +278,10 @@
       { "name": "Jianxin You", "role": "B.Sc. (2023)", "affiliation": "Ericsson", "initials": "JY" },
       { "name": "Sneha Sunil", "role": "B.Sc. (2022)", "affiliation": "M.Sc. student at University of Melbourne", "initials": "SS" },
       { "name": "Yang Li", "role": "B.Sc. (2021)", "affiliation": "Ph.D. student at National University of Singapore (NUS)", "initials": "YL" },
+      { "name": "Tengyi Xu", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "initials": "TX" },
+      { "name": "Tianqin Meng", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "photo": "tianqin-meng.jpg" },
+      { "name": "Lily Wang", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "initials": "LW" },
+      { "name": "Chloe Wei", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "photo": "chloe-wei.jpg" },
       { "name": "Sophia Quach", "role": "B.Sc. (2018)", "affiliation": "Morgan Stanley", "initials": "SQ" }
     ]
   }
