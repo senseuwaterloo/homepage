@@ -10,6 +10,14 @@
   {
     "year": "2027",
     "type": "conference",
+    "venue": "ICLR",
+    "topic": "ai-llm performance",
+    "content": "Jan Erik Bosenius, Zongxiong Chen, Dingfan Chen, Derui Zhu, <strong>Weiyi Shang</strong>, Sonja Schimmler, Alexander Pretschner. ProcessKernel: Calibrated Process Supervision for GPU Kernel Generation. <em>ICLR 2027 (accepted, forthcoming).</em>",
+    "pdf": ""
+  },
+  {
+    "year": "2027",
+    "type": "conference",
     "venue": "SANER",
     "topic": "testing",
     "content": "Haonan Zhang, Kundi Yao, Lizhi Liao, Yiming Tang, <strong>Weiyi Shang</strong>, Nidhi Narula, Catalin Sporea, Andrei Toma, Sarah Sajedi. Adopting Web GUI Test Automation with a Manual Testing Team: An Industrial Experience Report. <em>SANER Industry 2027 (accepted, forthcoming).</em>",
