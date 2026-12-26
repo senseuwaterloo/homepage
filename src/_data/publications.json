@@ -8,11 +8,27 @@
     "pdf": ""
   },
   {
+    "year": "2027",
+    "type": "conference",
+    "venue": "SANER",
+    "topic": "testing",
+    "content": "Haonan Zhang, Kundi Yao, Lizhi Liao, Yiming Tang, <strong>Weiyi Shang</strong>, Nidhi Narula, Catalin Sporea, Andrei Toma, Sarah Sajedi. Adopting Web GUI Test Automation with a Manual Testing Team: An Industrial Experience Report. <em>SANER Industry 2027 (accepted, forthcoming).</em>",
+    "pdf": ""
+  },
+  {
+    "year": "2026",
+    "type": "journal",
+    "venue": "JSS",
+    "topic": "logging ai-llm",
+    "content": "Ting Xu, Shenglin Zhang, Zijing Que, Zhimin Chen, Wenwei Gu, Yongqian Sun, <strong>Weiyi Shang</strong>, Kundi Yao, Dan Pei. HermesLog: A bridging model coordinated CoT reasoning between LLMs and SLMs collaborative fault diagnosis with edge autonomy. <em>Journal of Systems and Software</em>, 247, Article 113225 (May 2027; online 2026). DOI: 10.1016/j.jss.2026.113225.",
+    "pdf": ""
+  },
+  {
     "year": "2026",
     "type": "journal",
     "venue": "Science of Computer Programming",
     "topic": "ai-llm testing",
-    "content": "Zhiyuan Chen, Vanessa Nava-Camal, Ahmad Suleiman, Yiming Tang, Daqing Hou, <strong>Weiyi Shang</strong>. An Empirical Study on the Capability of LLMs in Decomposing Bug Reports. <em>Science of Computer Programming.</em>",
+    "content": "Zhiyuan Chen, Vanessa Nava-Camal, Ahmad D. Suleiman, Yiming Tang, Daqing Hou, <strong>Weiyi Shang</strong>. An Empirical Study on the Capability of LLMs in Decomposing Bug Reports. <em>Science of Computer Programming</em>, 256, Article 103556 (February 2027).",
     "pdf": "SCP2026_Bug_Report_Decomposition.pdf"
   },
   {
@@ -36,7 +52,7 @@
     "type": "journal",
     "venue": "IEEE IoT Journal",
     "topic": "logging",
-    "content": "Shenglin Zhang, Ting Xu, Zeyu Che, Yongqian Sun, Wenwei Gu, Yicheng Sui, Sibo Xia, <strong>Weiyi Shang</strong>, Kundi Yao, Jiayi Ma, Dan Pei. FSLog: A Federated Split Learning Framework for Privacy-Protected and Computation-Efficient Syslog Fault Diagnosis in IoT Networks. <em>IEEE Internet of Things Journal.</em>",
+    "content": "Ting Xu, Shenglin Zhang, Zeyu Che, Yongqian Sun, Wenwei Gu, Yicheng Sui, Sibo Xia, Zijing Que, Zhimin Chen, <strong>Weiyi Shang</strong>, Kundi Yao, Jiayi Ma, Dan Pei. FSLog: A Federated Split Learning Framework for Privacy-Protected and Computation-Efficient Syslog Fault Diagnosis in IoT Networks. <em>IEEE Internet of Things Journal.</em>",
     "pdf": "JIOT2026_FSLog.pdf"
   },
   {
@@ -284,7 +300,7 @@
     "type": "conference",
     "venue": "NeurIPS",
     "topic": "ai-llm",
-    "content": "Derui Zhu, Dingfan Chen, Jinfu Chen, Jens Grossklags, Walter Pretschner, and <strong>Weiyi Shang</strong>. More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation. <em>NeurIPS 2025.</em>",
+    "content": "Derui Zhu, Dingfan Chen, Jinfu Chen, Jens Grossklags, Alexander Pretschner, and <strong>Weiyi Shang</strong>. More Than Just Functional: LLM-as-a-Critique for Efficient Code Generation. <em>NeurIPS 2025.</em>",
     "pdf": "NEUIPS2025_ZHU.pdf"
   },
   {
