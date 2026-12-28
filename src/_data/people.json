@@ -29,7 +29,7 @@
         "role": "Ph.D. Student",
         "topic": "Performance Testing",
         "photo": "yuanjie_xia.jpg",
-        "links": [{ "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=UvQYGNoAAAAJ&hl=en" }]
+        "links": [{ "label": "Homepage", "href": "https://yuanjie-xia.github.io/" }, { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=UvQYGNoAAAAJ&hl=en" }]
       },
       {
         "name": "Haonan Zhang",
@@ -69,15 +69,10 @@
       },
       {
         "name": "Minsi Lu",
-        "role": "M.Sc. Student",
+        "role": "Ph.D. Student",
         "topic": "AI Software Performance",
-        "initials": "ML"
-      },
-      {
-        "name": "Pramod Chavali",
-        "role": "Undergraduate Student",
-        "affiliation": "University of Toronto",
-        "initials": "PC"
+        "initials": "ML",
+        "links": [{ "label": "Homepage", "href": "https://minsilu.github.io/" }]
       }
     ]
   },
@@ -248,16 +243,16 @@
   {
     "group": "Alumni — M.Sc. Students",
     "members": [
-      { "name": "Yixi Zhao", "role": "M.Sc. (2022–2025)", "affiliation": "RBC Capital Markets", "initials": "YZ" },
-      { "name": "Xiaoyu Cheng", "role": "M.Sc. (2022–2025)", "initials": "XC" },
-      { "name": "An Chen", "role": "M.Sc. (2021–2025)", "initials": "AC" },
+      { "name": "Yixi Zhao", "role": "MASc (2022–2025)", "affiliation": "RBC Capital Markets", "initials": "YZ" },
+      { "name": "Xiaoyu Cheng", "role": "MASc (2022–2025)", "initials": "XC" },
+      { "name": "An Chen", "role": "MASc (2021–2025)", "initials": "AC" },
       { "name": "Mostafa Jangali", "role": "M.Sc. (2019–2024)", "affiliation": "Developer at Arctrade", "initials": "MJ", "links": [{ "label": "Homepage", "href": "https://github.com/mjangali94" }, { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=vYllUD4AAAAJ&hl=en" }] },
-      { "name": "Hanying Shao", "role": "M.Sc. (2022–2024)", "affiliation": "Environment and Climate Change Canada", "initials": "HS" },
+      { "name": "Hanying Shao", "role": "MASc (2022–2024)", "affiliation": "Environment and Climate Change Canada", "initials": "HS" },
       { "name": "Andy Ta", "role": "M.Sc. (2021–2023)", "affiliation": "Developer at Hopper", "initials": "AT" },
       { "name": "Haonan Zhang", "role": "M.Sc. (2019–2021)", "affiliation": "Continued to Ph.D. in SENSE Lab", "photo": "haonan_zhang.jpg" },
       { "name": "Yuanjie Xia", "role": "M.Sc. (2019–2021)", "affiliation": "Continued to Ph.D. in SENSE Lab", "photo": "yuanjie_xia.jpg" },
       { "name": "Nian Liu", "role": "M.Sc. (2019–2021)", "affiliation": "Frontier Intelligence Capital", "initials": "NL" },
-      { "name": "Sophia Quach", "role": "M.Sc. (2019–2021)", "affiliation": "Morgan Stanley", "initials": "SQ" },
+      { "name": "Sophia Quach", "role": "MASc (2019–2021)", "affiliation": "Morgan Stanley", "initials": "SQ" },
       { "name": "Hetong Dai", "role": "M.Sc. (2018–2020)", "affiliation": "Continued to Ph.D. in SENSE Lab", "photo": "hetong_dai.jpg" },
       { "name": "Ling Chen", "role": "M.Sc. (2019–2020)", "affiliation": "Developer at Ericsson", "initials": "LC" },
       { "name": "Yi Zeng", "role": "M.Sc. (2017–2019)", "affiliation": "Developer at Morgan Stanley", "initials": "YZ" },
@@ -267,7 +262,7 @@
       { "name": "Armin Najafi", "role": "M.Sc. (2016–2018)", "affiliation": "Founding Engineer at Stealth AI Startup", "initials": "AN" },
       { "name": "Guilherme Padua", "role": "M.Sc. (2016–2018)", "affiliation": "Developer at Apple", "initials": "GP" },
       { "name": "Mehran Hassani", "role": "M.Sc. (2016–2018)", "affiliation": "Senior Developer at Kabam", "initials": "MH" },
-      { "name": "Muhammad Moiz Arif", "role": "M.Sc. (2015–2017)", "affiliation": "Associate Director at Moody's Analytics", "initials": "MA" }
+      { "name": "Muhammad Moiz Arif", "role": "M.Sc. (2015–2017)", "affiliation": "Director of Data Analytics at Moody's", "initials": "MA" }
     ]
   },
   {
@@ -275,9 +270,10 @@
     "members": [
       { "name": "Felix Li", "role": "B.Sc. (2024)", "affiliation": "University of Waterloo", "initials": "FL" },
       { "name": "Qianyun Shen", "role": "B.Sc. (2023)", "affiliation": "University of Montreal", "initials": "QS" },
-      { "name": "Jianxin You", "role": "B.Sc. (2023)", "affiliation": "Ericsson", "initials": "JY" },
+      { "name": "Jianxin You", "role": "B.Sc. (2023)", "affiliation": "M.Sc. student at Mila – Quebec AI Institute & Université de Montréal", "initials": "JY", "links": [{ "label": "Homepage", "href": "https://jianxyou.github.io/" }] },
       { "name": "Sneha Sunil", "role": "B.Sc. (2022)", "affiliation": "M.Sc. student at University of Melbourne", "initials": "SS" },
       { "name": "Yang Li", "role": "B.Sc. (2021)", "affiliation": "Ph.D. student at National University of Singapore (NUS)", "initials": "YL" },
+      { "name": "Pramod Chavali", "role": "Undergraduate Student", "affiliation": "University of Toronto", "initials": "PC" },
       { "name": "Tengyi Xu", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "initials": "TX" },
       { "name": "Tianqin Meng", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "photo": "tianqin-meng.jpg" },
       { "name": "Lily Wang", "role": "Undergraduate Student", "affiliation": "University of Waterloo", "initials": "LW" },
